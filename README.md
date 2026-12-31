@@ -2,18 +2,18 @@
 
 **不会写代码，也能在手机上做出自己的原生 App。** 说人话，它写代码、在手机本地构建、构建完直接装到桌面。
 
-- 包名：`io.github.mangi.lingxi`
+- 包名：`io.github.panjiaben.zaowu`
 - 官网 / 更新入口：http://124.222.12.31:8080
 - 交流反馈：QQ 群「灵犀交流」
 
 ## 下载
 
-最新正式包请到 **Releases** 页下载：
+最新正式包请到 **Releases** 页下载（应用内也会自动检查更新）：
 
 - 最新版：<https://github.com/panjiaben/zaowu-lingxi/releases/latest>
 - 直链格式：`https://github.com/panjiaben/zaowu-lingxi/releases/download/<版本标记>/Lingxi-<版本号>.apk`
 
-版本标记规则：`<versionCode>-<versionName>`，例如 `2026129018-0.1.13`。
+版本标记规则：`<versionCode>-<versionName>`，例如 `2026129062-0.1.57`。
 
 ## 安装
 
