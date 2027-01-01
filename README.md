@@ -13,7 +13,7 @@
 - 最新版：<https://github.com/panjiaben/zaowu-lingxi/releases/latest>
 - 直链格式：`https://github.com/panjiaben/zaowu-lingxi/releases/download/<版本标记>/Lingxi-<版本号>.apk`
 
-版本标记规则：`<versionCode>-<versionName>`，例如 `2026129062-0.1.57`。
+版本标记规则：`<versionCode>-<versionName>`，例如 `2026129073-0.1.68`。
 
 ## 安装
 
